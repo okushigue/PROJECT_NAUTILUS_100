@@ -1,0 +1,23 @@
+Species_Name,Common_Name,Category,Function_Primary,Function_Secondary,Function_Tertiary,Cultivation_Area_m2,Yield_kg_per_m2_cycle,Growing_Cycle_days,Annual_Cycles,Caloric_Value_kcal_per_kg,Annual_Yield_kcal_per_m2,Water_Usage_L_per_kg,Containment_Level,TRL,Notes
+Ipomoea batatas,Sweet Potato,Crop,Calorie-dense tubers,Edible leaves (protein),Biomass for composting,3500,8.5,120,3,860,21930,50,Low,9,Most productive crop per area
+Solanum tuberosum,Potato,Crop,Staple carbohydrate,Versatile preparation,Food security,2800,6.0,90,4,770,18480,70,Low,9,Reliable high-yield crop
+Triticum aestivum (dwarf),Dwarf Wheat,Crop,Grain production,Straw for fungi substrate,Cultural significance,2200,1.2,100,3.5,3400,14280,150,Low,8,Selected for short stature
+Chenopodium quinoa,Quinoa,Crop,Complete protein grain,Drought tolerant,High mineral content,1200,1.5,110,3,3680,16560,120,Low,8,Resistant to environmental stress
+Oryza sativa (dwarf),Dwarf Rice,Crop,Staple grain,Aquaponic integration,Psychological comfort food,1100,2.0,120,3,3600,21600,200,Medium,7,Water-intensive but aquaponic
+Phaseolus vulgaris,Common Bean,Legume,Protein source,Nitrogen fixation,Biomass,600,0.8,80,4.5,3400,12240,100,Low,9,Fixes atmospheric N2
+Lens culinaris,Lentil,Legume,Protein and micronutrients,Rapid growth cycle,Storage stable,500,0.6,70,5,3500,10500,80,Low,9,Fast harvest turnaround
+Pisum sativum,Pea,Legume,Protein and fiber,Edible shoots,Nitrogen fixation,400,1.0,60,6,810,4860,90,Low,9,Shoots harvestable early
+Spinacia oleracea,Spinach,Leafy Green,Vitamins and minerals,High yield per area,Short cycle,800,2.5,40,9,230,5175,60,Low,9,Continuous harvest possible
+Brassica oleracea (kale),Kale,Leafy Green,Nutrients and antioxidants,Long harvest period,Cold tolerant,700,2.0,60,6,490,5880,50,Low,9,Multiple harvests per plant
+Daucus carota,Carrot,Root Vegetable,Vitamins (A),Storage stable,Variety in diet,500,3.0,75,4.5,410,5535,40,Low,9,Long shelf life
+Fragaria spp.,Strawberry,Fruit,Vitamin C,Morale/psychological,Rapid fruiting,600,1.5,90,4,330,1980,80,Low,8,High value for morale
+Solanum lycopersicum,Tomato,Fruit,Vitamins and flavor,Aquaponic optimal,Versatile ingredient,600,4.0,85,4,180,2880,100,Low,9,Greenhouse favorite
+Spirulina platensis,Spirulina,Microalgae,Rapid protein production,Oxygen generation,Nutritional supplement,200,0.15,10,36,2900,15660,10,Critical,7,Highest photosynthetic efficiency
+Chlorella vulgaris,Chlorella,Microalgae,Oxygen and protein,Possible wastewater treatment,B-vitamin production,200,0.12,10,36,2800,12096,12,Critical,7,Wastewater bioremediation potential
+Pleurotus ostreatus,Oyster Mushroom,Fungus,Lignocellulose decomposition,Protein-rich food,Vitamin D production,300,2.0,30,12,220,5280,30,Medium,8,Grows on waste substrate
+Hermetia illucens,Black Soldier Fly,Insect,Organic waste processing,Protein for fish feed,Frass fertilizer production,80,Larvae: 15kg/day,14,26,1800,N/A,5,Critical,6,60% waste conversion rate
+Zophobas morio,Giant Mealworm,Insect,Waste bioconversion,Supplemental fish feed,Backup to BSF,40,Larvae: 8kg/day,21,17,2100,N/A,8,Critical,5,Alternative to BSF
+Oreochromis niloticus,Nile Tilapia,Fish,Animal protein and lipids,Nutrient production (ammonia),Aquaponic integration,500 m3 water,2.5 kg/m3,180,2,960,4800 per m3,1500,High,7,Feed conversion ratio 1.5:1
+Tetragonisca angustula,Jataí Bee,Insect,Pollination,Honey production,Psychological benefit,N/A,10kg honey/hive/year,N/A,N/A,3040,N/A,N/A,Medium-High,6,Stingless native pollinator
+Eisenia fetida,Red Wiggler,Annelid,Humus production,Compost aeration,Final-stage decomposition,100,Vermicast: 1kg/m2/day,N/A,N/A,N/A,N/A,N/A,Low,9,Processes insect frass
+Collembola spp.,Springtails,Microarthropod,Microbial control,Compost optimization,Soil structure,Integrated,N/A,N/A,N/A,N/A,N/A,N/A,Low,8,Cleanup crew in systems
